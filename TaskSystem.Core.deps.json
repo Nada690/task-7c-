@@ -1,0 +1,57 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "TaskSystem.Core/1.0.0": {
+        "dependencies": {
+          "Afterburner.Serialization": "0.7.0",
+          "Alekaei.Commands": "0.2.1-beta"
+        },
+        "runtime": {
+          "TaskSystem.Core.dll": {}
+        }
+      },
+      "Afterburner.Serialization/0.7.0": {
+        "runtime": {
+          "lib/net45/AdroitCode.Afterburner.Serialization.dll": {
+            "assemblyVersion": "0.7.0.19734",
+            "fileVersion": "0.7.0.0"
+          }
+        }
+      },
+      "Alekaei.Commands/0.2.1-beta": {
+        "runtime": {
+          "lib/netstandard2.0/Commands.dll": {
+            "assemblyVersion": "0.2.0.0",
+            "fileVersion": "0.2.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TaskSystem.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Afterburner.Serialization/0.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qP6mCBRSw7aIeu5mVZvtPhNenqkbVjli7/6v/oTjS51KID1Oz3wf83pYWSDZhtEM3BS2YQypjZ0YNV4kS89T+g==",
+      "path": "afterburner.serialization/0.7.0",
+      "hashPath": "afterburner.serialization.0.7.0.nupkg.sha512"
+    },
+    "Alekaei.Commands/0.2.1-beta": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-YujeUuaTNBLbkb7ml4vZ5BQwm8idkIxoEM2fxfrUVvDzPzv9vjNb9w3uITYhCp1uJpBL5wDtwe2kQ5C0eK0kBQ==",
+      "path": "alekaei.commands/0.2.1-beta",
+      "hashPath": "alekaei.commands.0.2.1-beta.nupkg.sha512"
+    }
+  }
+}

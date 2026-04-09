@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TaskSystem.Core/TaskSystem.Core.csproj" />
+  <Project Path="TaskSystem.Infrastructure/TaskSystem.Infrastructure.csproj" />
+  <Project Path="TaskSystem.Web/TaskSystem.Web.csproj" />
+</Solution>
